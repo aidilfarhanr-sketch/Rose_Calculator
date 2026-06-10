@@ -7,7 +7,7 @@ Aplikasi ini memiliki tampilan modern dengan tema mawar merah, desain responsive
 
 Klik link berikut untuk membuka aplikasi:
 
-[🔗 Buka Rose Calculator](https://aidilfarhanr-sketch.github.io/rose-calculator/)
+[🔗 Buka Rose Calculator](https://aidilfarhanr-sketch.github.io/Rose_Calculator/)
 
 
 
